@@ -355,7 +355,11 @@ h1, h2, h3, p { margin-top: 0; }
   .form-row { grid-template-columns: 1fr; }
   .footer-main { align-items: flex-start; flex-direction: column; }
   .footer-bottom { align-items: flex-start; flex-direction: column; line-height: 2; padding-bottom: 35px; }
-  .floating-enrol { display: none; }\n  .floating-whatsapp { right: 13px; bottom: 13px; min-height: 56px; padding: 8px 11px 8px 8px; gap: 8px; }\n  .whatsapp-pixel-icon { width: 34px; height: 34px; }\n  .whatsapp-cta-copy strong { font-size: 7px; }\n  .whatsapp-cta-copy small { font-size: 5px; }
+  .floating-enrol { display: none; }
+  .floating-whatsapp { right: 13px; bottom: 13px; min-height: 56px; padding: 8px 11px 8px 8px; gap: 8px; }
+  .whatsapp-pixel-icon { width: 34px; height: 34px; }
+  .whatsapp-cta-copy strong { font-size: 7px; }
+  .whatsapp-cta-copy small { font-size: 5px; }
   .background-robot-left { left: -95px; opacity: .08; }
   .background-robot-right { right: -70px; opacity: .08; }
   .pixels-one { left: 0; font-size: 15px; }
