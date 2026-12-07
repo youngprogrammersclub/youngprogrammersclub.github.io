@@ -1,0 +1,16 @@
+.env.example
+.gitignore
+README.md
+index.html
+package.json
+public/favicon.svg
+src/App.tsx
+src/components/PixelIcon.tsx
+src/components/PixelRobot.tsx
+src/config.ts
+src/main.tsx
+src/styles.css
+tsconfig.app.json
+tsconfig.json
+tsconfig.node.json
+vite.config.ts
