@@ -270,6 +270,7 @@ h1, h2, h3, p { margin-top: 0; }
 .enrol-form input::placeholder { color: var(--soft); }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .optional-label { color: var(--soft); font: 6px var(--pixel-font); }
+.field-label-line { display: flex; align-items: center; gap: 9px; min-height: 1.4em; }
 .submit-button { width: 100%; min-height: 48px; margin-top: 3px; }
 .form-status { margin: 0; padding: 11px; background: var(--panel-2); color: var(--teal); border: 1px solid var(--border); font-size: 11px; line-height: 1.7; }
 .privacy-note { color: var(--soft); font-size: 9px; line-height: 1.7; }
