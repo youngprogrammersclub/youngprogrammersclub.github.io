@@ -377,7 +377,7 @@ function App() {
           <div className="pixel-panel founder-panel">
             <div className="founder-visual">
               <div className="founder-frame">
-                <div className="founder-placeholder"><PixelIcon name="users" size={56} /><span>FOUNDER<br />PHOTO</span></div>
+                <img className="founder-photo" src="/images/frank-adeleye.png" alt="Frank Adeleye, founder and lead instructor of Young Programmers Club" />
                 <div className="founder-stamp">THE HUMAN<br />BEHIND THE<br />PIXELS.</div>
               </div>
               <span className="founder-caption">01 PERSON · BIG IDEAS · REAL LEARNING</span>
@@ -387,6 +387,9 @@ function App() {
               <p className="founder-role">{academy.founderRole}</p>
               <p>{academy.founderBio}</p>
               <p>My goal is to help young learners become confident problem-solvers who can turn their ideas into things that work.</p>
+              <a className="founder-link" href="https://linkedin.com/in/frank-adeleye" target="_blank" rel="noopener noreferrer">
+                <PixelIcon name="arrow" size={15} /> VIEW MY LINKEDIN PROFILE
+              </a>
               <div className="founder-signoff">LET'S BUILD SOMETHING GREAT. <PixelIcon name="spark" size={17} /></div>
             </div>
           </div>
@@ -469,6 +472,16 @@ function App() {
 
       <a className="floating-enrol" href="#enrol" onClick={(e) => { e.preventDefault(); scrollTo("enrol"); }}>
         <PixelIcon name="message" size={18} /><span>FREE INTRO CLASS</span>
+      </a>
+      <a
+        className="floating-whatsapp"
+        href={whatsappLink("Hello Young Programmers Club! I'd like to enquire about your programming classes.")}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with the founder on WhatsApp"
+      >
+        <span className="whatsapp-pixel-icon" aria-hidden="true"><PixelIcon name="message" size={23} /><b>WA</b></span>
+        <span className="whatsapp-cta-copy"><strong>CHAT WITH ME NOW</strong><small>ONE TAP TO WHATSAPP</small></span>
       </a>
     </div>
   );
