@@ -361,3 +361,87 @@ h1, h2, h3, p { margin-top: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* Readability and narrow-screen refinements */
+body { font-size: 16px; }
+.section-heading h2 { font-size: clamp(17px, 2.15vw, 24px); line-height: 1.65; letter-spacing: -.5px; }
+.section-heading p { font-size: clamp(15px, 1.25vw, 16px); line-height: 1.8; }
+.hero-description { font-size: clamp(16px, 1.35vw, 18px); }
+.programme-card h3, .project-info h3, .how-card h3, .experience-card h3 { font-size: 13px; line-height: 1.8; }
+.programme-card > p, .programme-details ul, .capstone strong, .how-card p, .admission-note p, .project-info p, .project-disclaimer, .founder-copy > p, .testimonial-empty p, .faq-answer, .enrol-copy > p, .enrol-points, .form-heading p, .enrol-form label, .enrol-form input, .enrol-form select, .form-status { font-size: 14px; line-height: 1.75; }
+.pathway-note, .schedule-note { font-size: 14px; line-height: 1.75; }
+.approach-callout { font-size: 15px; }
+.step-copy span { font-size: 14px; line-height: 1.65; }
+.faq-question { font-size: 15px; }
+.footer-main > p { font-size: 14px; line-height: 1.7; }
+.privacy-note { font-size: 12px; line-height: 1.7; }
+.experience-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.experience-card { min-width: 0; padding: 20px; border: 1px solid var(--border); background: var(--panel-2); }
+.experience-card > svg { color: var(--accent); margin-bottom: 18px; }
+.experience-card .mini-label { margin-bottom: 10px; }
+.experience-card h3 { margin: 8px 0 10px; }
+.experience-card p { color: var(--muted); font-size: 14px; line-height: 1.8; margin: 0; }
+.experience-schedule { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.experience-schedule > div { display: flex; align-items: center; gap: 14px; min-width: 0; padding: 16px; border: 1px solid var(--border); background: var(--panel); }
+.experience-schedule svg { flex: 0 0 auto; color: var(--teal); }
+.experience-schedule span { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.experience-schedule strong { font: 8px/1.7 var(--pixel-font); overflow-wrap: anywhere; }
+.experience-schedule small { color: var(--muted); font-size: 13px; line-height: 1.5; }
+.brand-name { font-size: 10px; letter-spacing: 0; }
+.brand-name small { font-size: 7px; }
+.programme-number, .programme-level, .programme-duration, .text-button, .programme-details > strong, .capstone span, .project-info > span, .founder-role, .founder-signoff { font-size: 8px; line-height: 1.8; }
+@media (max-width: 900px) {
+  .experience-grid { grid-template-columns: 1fr 1fr; }
+  .experience-card:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 700px) {
+  .section-heading h2 { font-size: clamp(16px, 4.2vw, 20px); line-height: 1.75; }
+  .section-heading p { font-size: 15px; }
+  .programme-card > p, .how-card p, .project-info p, .founder-copy > p, .faq-answer, .enrol-copy > p { font-size: 14px; }
+  .how-card h3 { font-size: 11px; line-height: 1.7; }
+  .experience-grid { grid-template-columns: 1fr; }
+  .experience-card:last-child { grid-column: auto; }
+  .experience-schedule { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .brand-name { font-size: 9px; }
+  .brand-name small { font-size: 6px; }
+}
+@media (max-width: 380px) {
+  .topbar { width: calc(100% - 16px); padding: 8px; gap: 6px; }
+  .brand { gap: 7px; min-width: 0; }
+  .brand-mark { width: 31px; height: 31px; flex: 0 0 31px; }
+  .brand-name { font-size: 8px; white-space: nowrap; }
+  .brand-name small { font-size: 5px; }
+  .topbar-actions { gap: 6px; }
+  .icon-button { width: 36px; height: 36px; }
+  .section-wrap { width: calc(100% - 16px); }
+  .pixel-panel { padding: 17px 12px; }
+  .hero h1 { font-size: clamp(15px, 4.7vw, 18px); letter-spacing: -1px; }
+  .hero-description { font-size: 15px; }
+  .hero-proof { gap: 7px; font-size: 6px; }
+  .hero-proof i { display: none; }
+  .hero-art { height: 290px; }
+  .hero-robot { width: min(210px, 75vw); }
+  .orbit-a { width: min(250px, 88vw); height: min(250px, 88vw); }
+  .orbit-b { width: min(200px, 70vw); height: min(200px, 70vw); }
+  .art-chip { transform: scale(.82); }
+  .label-bottom { max-width: 75%; }
+  .stats-strip > div { min-width: 0; padding: 14px 9px; }
+  .stats-strip span { font-size: 6px; overflow-wrap: anywhere; }
+  .experience-card { padding: 15px; }
+  .experience-schedule > div { padding: 13px; }
+  .faq-question { font-size: 14px; }
+  .faq-question > span { gap: 9px; }
+  .faq-answer { margin-left: 25px; }
+  .footer-bottom { overflow-wrap: anywhere; }
+}
+@media (max-width: 320px) {
+  .brand-name { font-size: 7px; }
+  .brand-name small { font-size: 5px; }
+  .hero h1 { font-size: 15px; }
+  .hero-proof { font-size: 5px; }
+  .pixel-panel { padding-left: 10px; padding-right: 10px; }
+  .experience-schedule strong { font-size: 7px; }
+  .hero-bottom-note { gap: 7px; }
+}
