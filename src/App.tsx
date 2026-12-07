@@ -437,7 +437,7 @@ function App() {
               <label>Parent / guardian name<input required value={form.parent} onChange={(e) => updateField("parent", e.target.value)} placeholder="Your full name" /></label>
               <div className="form-row">
                 <label>WhatsApp number<input required type="tel" value={form.phone} onChange={(e) => updateField("phone", e.target.value)} placeholder="+234..." /></label>
-                <label>Email <span className="optional-label">OPTIONAL</span><input type="email" value={form.email} onChange={(e) => updateField("email", e.target.value)} placeholder="you@email.com" /></label>
+                <label><span className="field-label-line"><span>Email</span><span className="optional-label">OPTIONAL</span></span><input type="email" value={form.email} onChange={(e) => updateField("email", e.target.value)} placeholder="you@email.com" /></label>
               </div>
               <label>Child's first name<input required value={form.child} onChange={(e) => updateField("child", e.target.value)} placeholder="First name only" /></label>
               <div className="form-row">
