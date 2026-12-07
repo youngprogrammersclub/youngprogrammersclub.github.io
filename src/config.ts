@@ -3,8 +3,8 @@
  * The WhatsApp number must use international format with no +, spaces or leading zero.
  */
 export const academy = {
-  name: "PIXEL ACADEMY",
-  shortName: "PIXEL",
+  name: "Young Programmers Club",
+  shortName: "YPC",
   tagline: "Think. Code. Build.",
   description:
     "We teach children and teenagers how to think logically, solve problems and build real things with programming.",
