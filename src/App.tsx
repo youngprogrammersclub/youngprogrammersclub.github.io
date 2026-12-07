@@ -178,7 +178,7 @@ function App() {
       <header className="topbar">
         <a className="brand" href="#home" onClick={(e) => { e.preventDefault(); scrollTo("home"); }}>
           <span className="brand-mark"><PixelIcon name="robot" size={23} /></span>
-          <span className="brand-name">{academy.name}<small>THINK. CODE. BUILD.</small></span>
+          <span className="brand-name">{academy.shortName}<small>THINK. CODE. BUILD.</small></span>
         </a>
 
         <nav className={`desktop-nav ${menuOpen ? "is-open" : ""}`} aria-label="Main navigation">
@@ -344,6 +344,35 @@ function App() {
           </div>
         </section>
 
+        <section className="section-wrap content-section" id="class-experience">
+          <div className="pixel-panel class-experience-panel">
+            <SectionHeading eyebrow="06 / INSIDE A LIVE SESSION" title="LEARN LIVE. KEEP EVERY LESSON." description="Our classes are live, guided and carefully documented, so students can focus on learning and revisit what they have covered." />
+            <div className="experience-grid">
+              <article className="experience-card">
+                <PixelIcon name="play" size={30} />
+                <span className="mini-label">LIVE ONLINE CLASSES</span>
+                <h3>Learn together on Google Meet</h3>
+                <p>Every lesson takes place live on Google Meet using our premium teaching setup. Students can ask questions, share their work and get guidance as they code.</p>
+              </article>
+              <article className="experience-card">
+                <PixelIcon name="clock" size={30} />
+                <span className="mini-label">RECORDINGS & NOTES</span>
+                <h3>Revisit the lesson anytime</h3>
+                <p>Sessions are recorded, and Google’s note-taking tools help capture important points. Students can revisit the lesson video whenever they need a refresher.</p>
+              </article>
+              <article className="experience-card">
+                <PixelIcon name="code" size={30} />
+                <span className="mini-label">A RECORD OF THEIR WORK</span>
+                <h3>Their code stays with them</h3>
+                <p>We keep each student’s classwork in code form as well as video recordings of the sessions. They can return to the code, review how it works and keep practising.</p>
+              </article>
+            </div>
+            <div className="experience-schedule">
+              <div><PixelIcon name="calendar" size={24} /><span><strong>SATURDAYS & SUNDAYS</strong><small>Two live sessions every week</small></span></div>
+              <div><PixelIcon name="clock" size={24} /><span><strong>2 HOURS PER SESSION</strong><small>Plenty of time to understand, build and practise</small></span></div>
+            </div>
+          </div>
+        </section>
         <section className="section-wrap content-section" id="founder">
           <div className="pixel-panel founder-panel">
             <div className="founder-visual">
@@ -354,7 +383,7 @@ function App() {
               <span className="founder-caption">01 PERSON · BIG IDEAS · REAL LEARNING</span>
             </div>
             <div className="founder-copy">
-              <SectionHeading eyebrow="06 / MEET THE FOUNDER" title="HELLO, I'M YOUR INSTRUCTOR." />
+              <SectionHeading eyebrow="07 / MEET THE FOUNDER" title="HELLO, I'M YOUR INSTRUCTOR." />
               <p className="founder-role">{academy.founderRole}</p>
               <p>{academy.founderBio}</p>
               <p>My goal is to help young learners become confident problem-solvers who can turn their ideas into things that work.</p>
@@ -365,7 +394,7 @@ function App() {
 
         <section className="section-wrap content-section" id="testimonials">
           <div className="pixel-panel testimonial-panel">
-            <SectionHeading eyebrow="07 / PARENT VOICES" title="TRUST STARTS WITH THE EXPERIENCE." description="We believe the best measure of our teaching is the confidence, curiosity and progress parents see in their children." />
+            <SectionHeading eyebrow="08 / PARENT VOICES" title="TRUST STARTS WITH THE EXPERIENCE." description="We believe the best measure of our teaching is the confidence, curiosity and progress parents see in their children." />
             <div className="testimonial-empty">
               <PixelIcon name="message" size={31} />
               <strong>REAL PARENT STORIES BELONG HERE.</strong>
@@ -376,7 +405,7 @@ function App() {
 
         <section className="section-wrap content-section" id="faq">
           <div className="pixel-panel faq-panel">
-            <SectionHeading eyebrow="08 / GOOD QUESTIONS" title="A FEW THINGS YOU MAY BE WONDERING." />
+            <SectionHeading eyebrow="09 / GOOD QUESTIONS" title="A FEW THINGS YOU MAY BE WONDERING." />
             <div className="faq-list">
               {faqs.map((faq, index) => (
                 <div className={`faq-item ${openFaq === index ? "faq-open" : ""}`} key={faq.q}>
@@ -394,7 +423,7 @@ function App() {
         <section className="section-wrap content-section enrol-section" id="enrol">
           <div className="pixel-panel enrol-panel">
             <div className="enrol-copy">
-              <span className="eyebrow">09 / YOUR CHILD'S NEXT CHAPTER</span>
+              <span className="eyebrow">10 / YOUR CHILD'S NEXT CHAPTER</span>
               <h2>READY TO<br /><span>BUILD</span> SOMETHING?</h2>
               <p>Book a FREE introductory class. Meet the teaching approach, ask questions and discover whether the academy is right for your child.</p>
               <div className="free-class-stamp"><PixelIcon name="gift" size={24} /><span>FIRST CLASS<br /><b>ON US.</b></span></div>
@@ -425,7 +454,7 @@ function App() {
         <div className="footer-main">
           <a className="brand" href="#home" onClick={(e) => { e.preventDefault(); scrollTo("home"); }}>
             <span className="brand-mark"><PixelIcon name="robot" size={22} /></span>
-            <span className="brand-name">{academy.name}<small>THINK. CODE. BUILD.</small></span>
+            <span className="brand-name">{academy.shortName}<small>THINK. CODE. BUILD.</small></span>
           </a>
           <p>Helping young minds move from consuming technology to creating with it.</p>
           <button className="pixel-button secondary-button" onClick={() => scrollTo("enrol")}>BOOK A FREE CLASS <PixelIcon name="arrow" size={14} /></button>
