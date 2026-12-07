@@ -1,94 +1,103 @@
-# Pixel Academy
+# Young Programmers Club
 
-A mobile-first, single-page website for a children's programming academy.
+**Think. Code. Build.**
 
-## Stack
+Young Programmers Club teaches children and teenagers how to think logically, solve problems and create with technology. Our live, instructor-led classes focus on practical programming, guided projects and building confidence through doing.
 
-- React + TypeScript + Vite
-- Custom pixel-style SVG icons and robot illustrations
-- CSS variables for dark/light themes
-- WhatsApp-based introductory class enquiry
+## What students learn
 
-## Requirements
+Our structured 24-month learning pathway has three stages:
+
+| Programme | Duration | Focus |
+| --- | ---: | --- |
+| JavaScript | 6 months | Programming foundations, logical thinking, problem-solving and browser-based game development |
+| Python | 8 months | Application development, structured problem-solving and game logic |
+| C++ & Robotics | 10 months | C++, electronics, sensors, circuits, robotics and automation |
+
+Students complete assessments before progressing to the next stage.
+
+## Who can join?
+
+- **Junior Programmers:** ages 6–11
+- **Teen Programmers:** ages 12–17
+- Beginners are welcome. Students are assessed and placed according to their age and existing ability.
+
+## How classes work
+
+- Live, instructor-led online lessons
+- Classes on Saturdays and Sundays
+- Two sessions per week, two hours per session
+- Practical exercises, guided projects and progress assessments
+- A free introductory class for families who want to learn more
+
+Class times are assigned according to age group and active programme. Contact us to confirm current availability.
+
+## Website
+
+The public website is published with GitHub Pages:
+
+**https://youngprogrammersclub.github.io/**
+
+The site includes programme information, our teaching approach, example projects, details about the founder, frequently asked questions and a WhatsApp enquiry form.
+
+## Run the website locally
+
+### Requirements
 
 - Node.js 20.19+ or 22.12+
 - npm
 - Git
 
-## Run locally
+### Setup
 
 ```bash
-npm install
+git clone https://github.com/youngprogrammersclub/youngprogrammersclub.github.io.git
+cd youngprogrammersclub.github.io
+npm ci
 npm run dev
 ```
 
-Open the local URL printed by Vite, usually http://localhost:5173.
+Open the local address printed by Vite, usually http://localhost:5173.
 
-## Configure the academy
-
-Edit `src/config.ts`:
-
-- `name`: academy name
-- `tagline`: short brand statement
-- `founderName`, `founderRole`, `founderBio`
-- `email`
-- `whatsappNumber`: international format, digits only
-
-Example Nigerian number: `2348012345678` (do not include `+`, spaces or the leading zero).
-
-You can also copy `.env.example` to `.env` and set:
-
-```env
-VITE_WHATSAPP_NUMBER=2348012345678
-```
-
-Restart the development server after changing environment variables.
-
-## Before launch
-
-1. Replace the temporary academy name.
-2. Set the real WhatsApp number.
-3. Replace the founder placeholder with a real, approved photograph and bio.
-4. Confirm the published class schedule and device requirements.
-5. Add genuine parent testimonials only after receiving permission.
-6. Test the enquiry form on a phone.
-7. Run `npm run build`.
-
-## Build
+### Production build
 
 ```bash
 npm run build
 npm run preview
 ```
 
-The production website is generated in `dist/`.
+Vite writes the production-ready website to `dist/`.
 
-## GitHub
+## Project structure
 
-```bash
-git init
-git add .
-git commit -m "Initial Pixel Academy website"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/pixel-academy.git
-git push -u origin main
+```text
+public/                 Static assets, favicon and founder photograph
+src/
+  components/           Reusable visual components
+  App.tsx               Homepage content and interactions
+  config.ts             Academy details and WhatsApp contact
+  main.tsx              Application entry point
+  styles.css            Responsive styling and themes
+index.html              HTML document and metadata
+.github/workflows/      GitHub Pages deployment workflow
 ```
 
-Create the GitHub repository first. Do not add a README, license or .gitignore on GitHub if you already have these files locally.
+## Updating academy details
 
-## Deploy to Render
+Edit `src/config.ts` to update the academy name, WhatsApp number, founder information and other shared details.
 
-Create a **Static Site** in Render and connect the GitHub repository.
+The WhatsApp number must use international format with digits only. For a Nigerian number, use the country code `234`, without a plus sign, spaces or the leading zero.
 
-- Build command: `npm install && npm run build`
-- Publish directory: `dist`
+You can alternatively set `VITE_WHATSAPP_NUMBER` in a local `.env` file. See `.env.example` for the format. Vite variables prefixed with `VITE_` are included in the browser bundle, so never store secret keys or credentials in them.
 
-Add `VITE_WHATSAPP_NUMBER` as a build environment variable in Render if you are not hardcoding it in `src/config.ts`.
+The enquiry form opens WhatsApp with a pre-filled message. The parent or guardian must press Send in WhatsApp to complete the enquiry. The website does not currently store form submissions in a database.
 
-Every push to the connected branch can trigger a new deployment if auto-deploy is enabled.
+## Deployment
 
-## Important note about enquiries
+Pushing a commit to `main` automatically runs the GitHub Actions workflow in `.github/workflows/deploy.yml`. The workflow installs dependencies, runs the production build and publishes `dist/` to GitHub Pages.
 
-The first version opens WhatsApp with a pre-filled enquiry message. It does not store submissions in a database or send them silently in the background. The parent must press Send in WhatsApp to complete the enquiry.
+You can also run the workflow manually from the repository's **Actions** tab.
 
-Do not put secret API keys in Vite variables beginning with `VITE_`; those values are exposed to the browser.
+## Contributing and maintenance
+
+This repository contains the source code for the Young Programmers Club public website. Keep academy information accurate, test responsive layouts and run `npm run build` before merging website changes.

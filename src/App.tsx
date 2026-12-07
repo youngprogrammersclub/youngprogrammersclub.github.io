@@ -111,7 +111,7 @@ function PixelDivider() {
 
 function App() {
   const [theme, setTheme] = useState<Theme>(() => {
-    const saved = localStorage.getItem("pixel-academy-theme");
+    const saved = localStorage.getItem("ypc-theme");
     return saved === "light" ? "light" : "dark";
   });
   const [menuOpen, setMenuOpen] = useState(false);
@@ -130,7 +130,7 @@ function App() {
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
-    localStorage.setItem("pixel-academy-theme", theme);
+    localStorage.setItem("ypc-theme", theme);
     const meta = document.querySelector('meta[name="theme-color"]');
     meta?.setAttribute("content", theme === "dark" ? "#0b1020" : "#f5f7fc");
   }, [theme]);
@@ -378,7 +378,7 @@ function App() {
             <div className="founder-visual">
               <div className="founder-frame">
                 <img className="founder-photo" src="/images/frank-adeleye.png" alt="Frank Adeleye, founder and lead instructor of Young Programmers Club" />
-                <div className="founder-stamp">THE HUMAN<br />BEHIND THE<br />PIXELS.</div>
+                <div className="founder-stamp">THE HUMAN<br />BEHIND YPC</div>
               </div>
               <span className="founder-caption">01 PERSON · BIG IDEAS · REAL LEARNING</span>
             </div>
