@@ -8,10 +8,10 @@ export const academy = {
   tagline: "Think. Code. Build.",
   description:
     "We teach children and teenagers how to think logically, solve problems and build real things with programming.",
-  whatsappNumber: import.meta.env.VITE_WHATSAPP_NUMBER || "2348000000000",
+  whatsappNumber: import.meta.env.VITE_WHATSAPP_NUMBER || "2348107824884",
   email: "hello@youracademy.com",
   locationLabel: "Online · West Africa Time (WAT)",
-  founderName: "Your Name",
+  founderName: "Frank Adeleye",
   founderRole: "Founder & Lead Instructor",
   founderBio:
     "I believe children should learn more than how to use technology. They should learn how to understand it, question it and create with it. My teaching approach puts problem-solving first, then turns those ideas into code through practical, guided projects.",
